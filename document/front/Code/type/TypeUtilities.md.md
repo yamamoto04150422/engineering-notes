@@ -43,7 +43,7 @@ export type KKG01012StatusType =
 
 ## type ofについて
 
-JavaScripとTypeScriptで意味が異なる
+JavaScriptとTypeScriptで意味が異なる
 
 ### サンプル
 

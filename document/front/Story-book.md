@@ -4,7 +4,7 @@
 
 npx storybook@latest init
 
-src/stotiees 削除
+src/stories 削除
 
 ## 全てに適用
 
@@ -13,4 +13,4 @@ tags: ["autodocs"],
 
 ## UIライブラリのスタイル適用
 
-cssファイルの事前読みこみ
+cssファイルの事前読み込み
