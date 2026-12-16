@@ -7,9 +7,9 @@
 
 | フォルダ | 内容 |
 |---|---|
-| `document/` | 技術ドキュメント。フロントエンド、バックエンド、HTTP、Git、Docker、CI/CD、セキュリティなど |
+| `document/` | 技術ドキュメント。`frontend/`、`backend/`、`api/`（HTTP・OpenAPI・REST）、`infra/`（Docker・クラウド・CI/CD）、`git/`、`security/`、`vscode/` |
 | `design-document/thinking/` | 設計の考え方。BFF、RPC、テストフェーズ、要件定義など |
-| `work/` | 仕事への取り組み方。ディープワーク、ペアプロ、仕事の難しさなど |
+| `work/` | 仕事への取り組み方。ディープワーク、ペアプロ、リモート組織（GitLab）など |
 | `reading/` | 読書メモ。テーマごとにまとめる |
 | `link/` | 参考リンク集 |
 
