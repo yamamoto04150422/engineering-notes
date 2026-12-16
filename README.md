@@ -8,9 +8,9 @@
 | フォルダ | 内容 |
 |---|---|
 | `document/` | 技術ドキュメント。フロントエンド、バックエンド、HTTP、Git、Docker、CI/CD、セキュリティなど |
-| `designDocument/thinking/` | 設計の考え方。BFF、RPC、テストフェーズ、要件定義など |
-| `designDocument/working/` | 仕事への取り組み方と読書メモ。ディープワーク、ペアプロ、リーダーシップなど |
-| `Link/` | 参考リンク集 |
+| `design-document/thinking/` | 設計の考え方。BFF、RPC、テストフェーズ、要件定義など |
+| `design-document/working/` | 仕事への取り組み方と読書メモ。ディープワーク、ペアプロ、リーダーシップなど |
+| `link/` | 参考リンク集 |
 
 ## 主な技術スタック
 
@@ -19,6 +19,8 @@ Next.js / React / TypeScript / Spring Boot
 ## 書き方のルール
 
 - 1ファイル1テーマ
+- フォルダ名は小文字のケバブケース（例：`jest-rtl`、`open-api`）
+- Markdownのファイル名はパスカルケース（例：`HttpCache.md`）
 - 読書メモは本ごとではなくテーマごとにまとめる
 - 「読んだ内容」と「仕事でどう使うか」を分けて書く
 
